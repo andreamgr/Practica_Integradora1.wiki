@@ -6,4 +6,4 @@ Como objetivo se evaluaran los conocimientos de la practica 1 y 2.
 # Desarrollo 
 # Preguntas y resultados
 # Video 
- 
+
