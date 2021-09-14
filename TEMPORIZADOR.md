@@ -18,9 +18,11 @@ Como objetivo se evaluaran los conocimientos de la practica 1 y 2.
 4. Aquí en el _loop_ se lee cada uno de los botones dependiendo de lo que queramos ya sea inicio, pausa o precarga
 5. En esta parte de _precarga_ se va reduciendo el valor de inicio "INIT_VALUE" y se guarda en "RESULT"
 6. Aquí en _pausa_ lo que pasa es que limpia las variables y lee otra vez los botones.
-7. En esta parte de _play_ se vuelve a llamar al valor inicial y se limpian las variables, nuevamente ve si hay alguna otra acción si no seguimos en en el mismo, en esta parte entra el reloj yua que mandamos llamar al _delay_ .
-8. Aquí en _OP_ se imprimen los displays mediante la variable RESULT. 
-
+7. En esta parte de _play_ se vuelve a llamar al valor inicial y se limpian las variables, nuevamente ve si hay alguna otra acción si no seguimos en en el mismo, en esta parte entra el reloj ya que mandamos llamar al _delay_ .
+8. Aquí en _OP_ se imprimen los displays mediante la variable RESULT, aquí se mandan llamar SET_MINUTOS, SET_SEGUNDOSD y SET_SEGUNDOSU (cada display). 
+9. En esta parte se muestran las salidas de cada número para los displays. 
+10. Por último están los retardos que se utilizaron en la práctica pasada. 
+11. En la siguiente imagen se muestra nuestra simulación en Proteus del temporizador.
 
 # Preguntas y resultados
 1.  ¿Cómo garantizas que los retardos son de aproximadamente 1 segundo? R= A través de una variable la cuál se encarga de realizar ese conteo, además de qué se toma a consideración 
