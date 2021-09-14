@@ -35,7 +35,7 @@ Como objetivo se evaluaran los conocimientos de la practica 1 y 2.
 ![](https://github.com/andreamgr/Practica_Integradora1/blob/master/Img/11.jpg)
 # Preguntas y resultados
 1.  ¿Cómo garantizas que los retardos son de aproximadamente 1 segundo? R= A través de una variable la cuál se encarga de realizar ese conteo, en nuestro caso utilizamos un retardo que tomamos como base, en el código esta dentro de _DELAY_1DS _.
- 
+2.  Presenta el diagrama de flujo del programa desarrollado.
 # Video 
 **https://www.youtube.com/watch?v=jLNOixNhobE**
 
